@@ -1,3 +1,4 @@
+# Lab 10 CI: tests, Docker build/run, Docker Compose with MongoDB
 name: CI
 
 on:
