@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.3",
   "info": {
-    "title": "Mini Twitter API - Lab 8",
+    "title": "Mini Twitter API - Lab 10",
     "version": "1.0.0",
     "description": "Create a post first, then use its ID to test the other endpoints. Data resets when the server restarts."
   },
