@@ -1,0 +1,9 @@
+node_modules
+npm-debug.log
+.env
+.git
+.github
+*.test.js
+Dockerfile
+compose.yaml
+README.Docker.md
